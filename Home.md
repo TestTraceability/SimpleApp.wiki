@@ -1,12 +1,12 @@
-Welcome to the SimpleApp wiki!
+Lorem Ipsum!
 
 
-Here is a simple flow chart
+Lorme ipsum
 
 ```mermaid
 graph TD;
-    Ascii-->Bitecodes;
-    Ascii-->Code;
-    Byte-->Data;
-    Code-->Data;
+    Lorem-->Ipsum;
+    Neque-->Porro;
+    Lorem-->Neque;
+    Ipsum-->Porro;
 ```
