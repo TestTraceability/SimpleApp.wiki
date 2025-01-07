@@ -1,0 +1,1 @@
+The app shall have a GUI #1 https://github.com/TestTraceability/SimpleApp/issues/1#issue-2768945126
