@@ -8,4 +8,5 @@ graph TD;
     Ascii-->Bitecodes;
     Ascii-->Code;
     Byte-->Data;
+    Code-->Data;
 ```
