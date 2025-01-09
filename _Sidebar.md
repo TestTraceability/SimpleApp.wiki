@@ -1,8 +1,9 @@
 Sidebar
 
+ * [[Index]](https://github.com/TestTraceability/SimpleApp/wiki)
  * [[Introduction]](https://github.com/TestTraceability/SimpleApp/wiki)
  * External Interface Requirements
-   - Summary
+   - [[Summary]](https://github.com/TestTraceability/SimpleApp/wiki/External-Interface-Summary)
    - EI1
    - EI2
    - EI3
@@ -41,5 +42,7 @@ Sidebar
      - [[AF6 funcion 4]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
      - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
      - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+ - Global requirements
+ - Conclussion
 
 
