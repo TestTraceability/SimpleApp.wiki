@@ -1,7 +1,17 @@
 Sidebar
 
- - [[Introduction]](https://github.com/TestTraceability/SimpleApp/wiki)
- - Functional Areas
+ * [[Introduction]](https://github.com/TestTraceability/SimpleApp/wiki)
+ * External Interface Requirements
+   - Summary
+   - EI1
+   - EI2
+   - EI3
+   - EI4
+   - EI5
+   - EI6
+ * Internal Interface Requirements
+   - Summary
+ * Functional Areas
    - [[Area Funcional 1]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
      - [[AF1 funcion 1]](https://github.com/TestTraceability/SimpleApp/wiki)
      - [[AF1 funcion 2]](https://github.com/TestTraceability/SimpleApp/wiki)
@@ -25,16 +35,11 @@ Sidebar
      - [[AF5 funcion 4]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
      - [[AF5 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
    - [[Area Funcional 6]](https://github.com/TestTraceability/SimpleApp/wiki)
-    - [[AF6 funcion 1]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-    - [[AF6 funcion 2]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-    - [[AF6 funcion 3]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-    - [[AF6 funcion 4]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-    - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-    - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 1]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 2]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 3]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 4]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
+     - [[AF6 funcion 5]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
 
 
-
-
-- [[AF 1]](https://github.com/TestTraceability/SimpleApp/wiki)
-  - [[Función 1]](https://github.com/TestTraceability/SimpleApp/wiki/subpage)
-- [[AF 2]](https://github.com/TestTraceability/SimpleApp/wiki)
