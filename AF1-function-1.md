@@ -1,2 +1,1 @@
-Requirement shall be satisfied [#1](https://github.com/TestTraceability/SimpleApp/issues/1#issue-2768945126)
-Requirement shall be satisfied [#2](https://github.com/TestTraceability/SimpleApp/issues/1#issue-2768945126)
+Requirement shall be satisfied [#5](https://github.com/TestTraceability/SimpleApp/issues/5)
