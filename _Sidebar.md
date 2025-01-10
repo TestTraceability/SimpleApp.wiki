@@ -1,7 +1,7 @@
 Sidebar
 
  * [[Index]](https://github.com/TestTraceability/SimpleApp/wiki)
- * [[Introduction]](https://github.com/TestTraceability/SimpleApp/wiki)
+ * [[Introduction]](https://github.com/TestTraceability/SimpleApp/wiki/Introduction)
  * External Interface Requirements
    - [[Summary]](https://github.com/TestTraceability/SimpleApp/wiki/External-Interface-Summary)
    - EI1
