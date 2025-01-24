@@ -5,4 +5,6 @@ This is a subtitle
 ------------------
 
 
-Brief introduction of the project and specification
+.. role:: red
+
+Brief introduction of the :blue: `project and specification`
