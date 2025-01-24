@@ -5,6 +5,6 @@ This is a subtitle
 ------------------
 
 
-.. role:: red
+.. role:: blue
 
 Brief introduction of the :blue: `project and specification`
