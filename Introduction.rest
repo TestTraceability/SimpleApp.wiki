@@ -4,10 +4,6 @@ This is a title
 This is a subtitle
 ------------------
 
-.. raw:: html
 
-    <style> .blue {color:blue} </style>
 
-.. role:: blue
-
-Brief introduction of the\ :blue: `project and specification`
+Brief introduction of the `project and specification`
