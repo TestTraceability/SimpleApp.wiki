@@ -1,1 +1,1 @@
-Requirements
+This requirement shall be satisfied https://github.com/TestTraceability/SimpleApp/issues/2#issue-2768969563
