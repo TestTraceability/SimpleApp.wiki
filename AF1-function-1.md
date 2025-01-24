@@ -1,1 +1,0 @@
-Requirement shall be satisfied [#5](https://github.com/TestTraceability/SimpleApp/issues/5)

@@ -1,0 +1,5 @@
+.. dropdown:: Dropdown title
+    :animate: fade-in  # Makes the text fade into picture
+    :color: primary  # Makes the dropdown green instead of grey
+
+    Requirement shall be satisfied :ref:`#5<https://github.com/TestTraceability/SimpleApp/issues/5>`
